@@ -23,7 +23,7 @@
 ### Merchant's Guild
 
 ### Adventurer's Guild
-* Guild Leader
+* Guild Leader (Deceased)
 * Nyshin (Deceased)
 
 
