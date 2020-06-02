@@ -16,7 +16,7 @@ wis: | 18
 cha: | 9
 proficiency: | 3
 passive perception: | 12
-| proficiencies: | <ul><li>Athletics</li><li>Deception</li><li>Insight</li><li>Intimidation</li><li>Perception</li><li>Sleight of Hand</li><li>Stealth (Expert)</li> |
+| proficiencies: | <ul><li>Insight</li><li>Medicine</li><li>Persuasion</li><li>Religion</li><li>Survival</li>|
 | feats: |
 | spells: |
 ---
