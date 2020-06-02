@@ -1,0 +1,5 @@
+* [Home](https://github.com/mcculzac/brouwer/wiki)
+* [List of NPCs](https://github.com/mcculzac/brouwer/wiki/List-of-NPCS)
+* [List of PCs](https://github.com/mcculzac/brouwer/wiki/List-of-PCs)
+* [Locations](https://github.com/mcculzac/brouwer/wiki/Locations)
+* [Plots](https://github.com/mcculzac/brouwer/wiki/Plots)
