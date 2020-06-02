@@ -1,1 +1,1 @@
-* Session 1
+* [Session 1](https://github.com/mcculzac/brouwer/wiki/Session-1)
