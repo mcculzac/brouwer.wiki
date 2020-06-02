@@ -15,6 +15,7 @@ int: | 13
 wis: | 15
 cha: | 8
 proficiency: | 3
+Passive Perception: | 12
 | proficiencies: | <ul><li>Acrobatics</li><li>Athletics</li><li>Insight</li><li>Investigation</li><li>Perception</li><li>Sleight of Hand</li><li>Stealth (Expert)</li> |
 | feats: |
 | spells: |
