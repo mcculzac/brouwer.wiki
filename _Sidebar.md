@@ -3,3 +3,4 @@
 * [List of PCs](https://github.com/mcculzac/brouwer/wiki/List-of-PCs)
 * [Locations](https://github.com/mcculzac/brouwer/wiki/Locations)
 * [Plots](https://github.com/mcculzac/brouwer/wiki/Plots)
+* [Sessions](https://github.com/mcculzac/brouwer/wiki/Sessions)
