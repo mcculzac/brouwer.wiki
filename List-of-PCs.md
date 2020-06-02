@@ -1,5 +1,5 @@
 * [Evritt Greymane](https://github.com/mcculzac/brouwer/wiki/Evritt-Greymane) (Ryan)
-* Bron Steadmor (Jackman)
+* [Bron Steadmor](https://github.com/mcculzac/brouwer/wiki/Bron-Steadmor-(Jackman)) (Jackman)
 * Lochland Bryne (Jacob)
 * Styrut Pickel (Vande)
 * (Kass)
