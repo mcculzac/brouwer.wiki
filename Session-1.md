@@ -24,7 +24,17 @@ Distribute the Information on party members:
 * Vande: Styrut is very brave and will never run from a fight. In his past, he was the sole survivor of a large fight that resulted in his comrades falling. He hates the forest despite being raised there.
 
 * Everyone describes their characters physical appearance, name and class.
-* Everyone just finished escorting a caravan as a contract for the Caravaner's Guild. Faced a few crazed animals a la giant elks, goats, eagles and so forth. Eventually found out a crazed old hermit was to blame, stirring up the local wildlife. When confronted he attacked, and as a result he was killed by 
+* Everyone just finished escorting a caravan as a contract for the Caravaner's Guild. Faced a few crazed animals a la giant elks, goats, eagles and so forth. Eventually found out a crazed old hermit was to blame, stirring up the local wildlife. When confronted he attacked, and as a result he was killed by kass? Mention how killing humanoids is generally avoided when possible, but people understand self defense.
+
+"As you settle in to your seats and grab a tankard of your preferred beverage, one of you brings up the killing of the hermit, asking the thoughts of others on how they feel about it." 
+
+## Plans
+Have people talk about the murder in brief, get a little into their character and digest the information on the others and so forth. They have been staying at the Trotting Unicorn. After some time, Deedledob, a tweedy looking individual, walks over with a noticeable limp. He thanks them for helping the caravan, and jokes about not being able to have a nice hunt. (He is not aware of the murder of the man). He asks if they got any nice game meat as he hands them a pouch containing 150 gp. "100 for the job, and 50 for a good work bonus." He then asks if they had any idea what was causing the weird animal attacks. Additionally at some point, he says that there's likely more contract work they can do if they'd like. He also casually mentions that if they want a break from dangerous work, the crown is paying good coin for laborers to clear the debris from the wizard tower explosion. 
+
+"Here's hoping that area finally sees some development now that the court wizard left town. Don't know if you've ever been down there, but there was about a three hundred foot area around the tower that was completely deserted 'cause no one wants to live next to a wizard. Shouldn't be too surprised that after his experiment went all wrong, the king finally did good and expelled him from the land."
+
+Random notes:
+* Magical Oddities is a shop, but the torches out front are out, and it's boarded up. However, a pawn shop named Pedon Scoppa with some magic items exists nearby in the SW (pronounced like the word saw) ward. It only has 1 magic item, a paintbrush that is only movable when being touched by bare skin. The shopkeep, Dalan (human, heavyset, balding with a bad combover and a patchy greying beard, perception check allows to know he is stinky and doesn't shower much), knows of some info of where some sweet stuff might be. MAGICAL ODDITIES was a magic shop that he had heard about but never been, but it boarded up. It's hard to find and somewhere in the Cee ward, but there might be some magic items still around. It does have a magic item, but it's guarded by an invisible stalker.
 
 ## Session Notes
 
