@@ -16,7 +16,8 @@ wis: | 10
 cha: | 16
 proficiency: | 3
 passive perception: | 13 |
-| Languages: | Elvish, Orc |
+| Languages: | Common, Elvish, Orc |
+Gloves: | no
 | proficiencies: | <ul><li>Athletics</li><li>History</li><li>Intimidation</li><li>Investigation</li><li>Perception</li>|
 | feats: sharpshooter |
 | spells: |
