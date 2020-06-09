@@ -21,6 +21,7 @@ Gloves: | Yes
 | proficiencies: | <ul><li>Athletics</li><li>Deception</li><li>Insight</li><li>Intimidation</li><li>Performance</li><li>Persuasion</li><li></li> |
 | feats: |
 | spells: |
+| Age: | 150 |
 
 ---
 
