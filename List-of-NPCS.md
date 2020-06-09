@@ -28,6 +28,7 @@
 
 
 ### Caravaner's Guild
+* Deedledob
 
 
 ## Shopkeeps
@@ -35,6 +36,12 @@
 ### Prancing Horsey
 
 * Polk (Pollock)
+
+### Trotting Pony
+* Derek (Squeaky/prepubescent voice, 35, human)
+
+### Pedon Scoppa
+* Dalan
 
 ### Special
 * Gorblin
