@@ -16,6 +16,8 @@ wis: | 14
 cha: | 11
 proficiency: | 3
 passive perception: | 12
+Languages: | Common, Celestial, Dwarvish
+Gloves: | ???
 | proficiencies: | <ul><li>Acrobatics</li><li>Medicine</li><li>Religion</li><li>Perception</li>|
 | feats: sharpshooter |
 | spells: |
