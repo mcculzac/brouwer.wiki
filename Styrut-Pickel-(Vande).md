@@ -21,6 +21,7 @@ Gloves: | no
 | proficiencies: | <ul><li>Athletics</li><li>History</li><li>Intimidation</li><li>Investigation</li><li>Perception</li>|
 | feats: sharpshooter |
 | spells: |
+| Age: | 142 |
 ---
 
 ## Given
