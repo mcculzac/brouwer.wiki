@@ -37,5 +37,38 @@ Random notes:
 * Magical Oddities is a shop, but the torches out front are out, and it's boarded up. However, a pawn shop named Pedon Scoppa with some magic items exists nearby in the SW (pronounced like the word saw) ward. It only has 1 magic item, a paintbrush that is only movable when being touched by bare skin. The shopkeep, Dalan (human, heavyset, balding with a bad combover and a patchy greying beard, perception check allows to know he is stinky and doesn't shower much), knows of some info of where some sweet stuff might be. MAGICAL ODDITIES was a magic shop that he had heard about but never been, but it boarded up. It's hard to find and somewhere in the Cee ward, but there might be some magic items still around. It does have a magic item, but it's guarded by an invisible stalker.
 
 ## Session Notes
+Ryan: 47, gloves
+Kass: 150, gloves
+Jackman: 25, gloves
+Vande: 142, no gloves
+
+Gorthaur has shiny black armor. 
+Ryan has a dad bod. And is depressed.
+
+Derek, bartender. He has squeaky voice and is 35 human. (he had a thing with voice!)
+
+The inn is in a nice area, street goes nw to se. Not too many houses, mostly shops. Common area.
+
+King instituted prison reform and has community service. Mandatory for prison work, can work off debt faster. City guard watches over it, causes tension with prison wardens.
+
+Vande has leather gloves.
+
+Guard says clerics can’t do the trap stuff.
+
+Frugality:
+Ryan: 2
+Jackman: 3
+Vande: 1
+Kass: 1
+
+There are traps near the wizard tower and the Trotting Unicorn. Jackman showed orb but not mushroom. 
+
+Deedledob has proposal to go to Norwich. Escort vegetable like gourds to Norwich (really smugglers smuggling gold one way and lyrium back). 
+They learn Derek (high squeaky voice) is actually 35.
+
+They went to Pedon Scoppa and threatened the shopkeep Dalan. He WILL file charges with the city guard, which they will investigate but not take seriously.  He mentions the whole breaking into Magical Oddities.
+
+
+
 
 ## Summary
