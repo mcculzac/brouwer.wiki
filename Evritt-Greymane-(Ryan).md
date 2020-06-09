@@ -1,3 +1,6 @@
+## Description
+"Has a dad bod, human, 47 years old."
+
 | | |
 | --- | --- |
 | name:| Evritt Greymane | 
@@ -21,6 +24,7 @@ Passive Perception: | 12
 | proficiencies: | <ul><li>Acrobatics</li><li>Athletics</li><li>Insight</li><li>Investigation</li><li>Perception</li><li>Sleight of Hand</li><li>Stealth (Expert)</li> |
 | feats: |
 | spells: |
+| Age: | 47 |
 
 ---
 
