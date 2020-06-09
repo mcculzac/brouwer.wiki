@@ -16,6 +16,8 @@ wis: | 18
 cha: | 9
 proficiency: | 3
 passive perception: | 12
+Languages: | Common, Dwarvish, Elvish, Undercommon
+Gloves: | yes
 | proficiencies: | <ul><li>Insight</li><li>Medicine</li><li>Persuasion</li><li>Religion</li><li>Survival</li>|
 | feats: |
 | spells: |
