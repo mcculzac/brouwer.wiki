@@ -16,6 +16,8 @@ wis: | 10
 cha: | 16
 proficiency: | 3
 Passive Perception: | 10
+Languages: | Celestical, Common. Orc
+Gloves: | Yes
 | proficiencies: | <ul><li>Athletics</li><li>Deception</li><li>Insight</li><li>Intimidation</li><li>Performance</li><li>Persuasion</li><li></li> |
 | feats: |
 | spells: |
