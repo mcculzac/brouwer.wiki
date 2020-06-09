@@ -9,7 +9,8 @@ High amounts of community services (read. slavery) to keep streets clean. They a
 * City guard is required to watch the prisoners that are served community time. They don't like it as they hate being prison watches. Causes friction between the prison warden and city guard folk.
 
 ## Engelbert's Quest to cast Level 10 Spell
-### King Kalagin had court wizard killed, told everyone the wizard had an experiment that went wrong and as a result of the explosion killed him, but in reality had members of his royal guard go after him causing massive causalties (50+ of equipped members that can be found in the wreckage). Continued excavation leads in new results. After a time, bodies are found and the excavation is limited to royal only.
+### Assassination
+* King Kalagin had court wizard killed, told everyone the wizard had an experiment that went wrong and as a result of the explosion killed him, but in reality had members of his royal guard go after him causing massive causalties (50+ of equipped members that can be found in the wreckage). Continued excavation leads in new results. After a time, bodies are found and the excavation is limited to royal only.
 
 ## Lord Atholl's Revolution
 
