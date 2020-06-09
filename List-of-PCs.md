@@ -1,4 +1,4 @@
-* [Evritt Greymane](https://github.com/mcculzac/brouwer/wiki/Evritt-Greymane) (Ryan)
+* [Evritt Greymane](https://github.com/mcculzac/brouwer/wiki/Evritt-Greymane-(Ryan)) (Ryan)
 * [Bron Steadmor](https://github.com/mcculzac/brouwer/wiki/Bron-Steadmor-(Jackman)) (Jackman)
 * [Lochland Bryne](https://github.com/mcculzac/brouwer/wiki/Lochland-Bryne-(Jacob)) (Jacob)
 * [Styrut Pickel](https://github.com/mcculzac/brouwer/wiki/Styrut-Pickel-(Vande)) (Vande)
