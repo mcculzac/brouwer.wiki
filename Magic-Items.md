@@ -8,4 +8,4 @@
 | | | |
 | Mushroom | No | Jackman | A spotted white and red mushroom of unusual size, nearly a foot in size. It is laced with lyrium dust and is very explosive. Additionally, if consumed, applies a lyrium high to the eater, however consuming the whole plant may be very negative to the user if not a regular consumer of lyrium. | | | |
 | | | |
-| Orb | Yes | Jackman | A smooth black stone that on one side opens to reveal a mouth-like opening with purple quartz teeth. Touching this item with bare skin causes attunement. Once attuned, the user cannot choose to be unattuned without dispel magic or similar curse resolution. 
+| Orb | Yes | Jackman | A smooth black stone that on one side opens to reveal a mouth-like opening with purple quartz teeth. Touching this item with bare skin causes attunement. Once attuned, the user cannot choose to be unattuned without dispel magic or similar curse resolution. For each day attuned, increases strength by 1, but decreases maximum HP by 10% up to 8 stacks. | | | |
