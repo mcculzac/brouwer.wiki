@@ -21,6 +21,7 @@ Gloves: | yes
 | proficiencies: | <ul><li>Insight</li><li>Medicine</li><li>Persuasion</li><li>Religion</li><li>Survival</li>|
 | feats: |
 | spells: |
+| Age: | 25 |
 ---
 
 ## Given
