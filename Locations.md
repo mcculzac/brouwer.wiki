@@ -17,3 +17,6 @@
 ### Pedon Scoppa
 * Shopkeep: Dalan, (older, balding, potbelly, 
 * Run down pawn shop, only has one magic item (Paintbrush). Has other odds and ends, gives peopel trash gold for their sells. Buys most things (But not all!)
+
+## Norwich
+On a river that flows towards Karnaugh and empties out into the ocean next to it. * River is corrupted by lyrium dust excess, caused by the manufacturing processes there that the King is having there. Crafting something? underground around there underneath causing excess lyrium to leak into the water supply and enrage creatures nearby. Explicitly, causes those attuned to nature and the forest to attack the supply runs.
