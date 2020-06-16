@@ -21,5 +21,12 @@ IF the party gets to Norwich early, no one is there to greet them. If they follo
 
 ## Session Notes
 
+Jacob age: 28, yes to gloves, 2 to frugality
+
+They find body with stuff. Set it on fire, burn down shit around it. Oops. When they come back have a big burnt area around them!!!!
+
+They fought nymphs, ryan went on drug trip to suggest the nymphs were poisoned in the water somehow. They fought and killed nymphs, and set fire TWICE. The inn at Norwich is the Hurrying Colt. killed nymph that was just being defensive. Hehehh. Nice one was named Grownya. 
+The tavern is FUCKING LIT. It’s actually LIT. hella people in it during the day. They workers are hella rich due to being paid FAT stacks to mine even tiny amounts of silver from the Silverfall mines, as such they fling around money like it's nothing, and prices are more expensive but not a ton to keep them happy.
+
 ## Summary
 
