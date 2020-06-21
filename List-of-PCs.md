@@ -3,3 +3,4 @@
 * [Lochland Bryne](https://github.com/mcculzac/brouwer/wiki/Lochland-Bryne-(Jacob)) (Jacob)
 * [Styrut Pickel](https://github.com/mcculzac/brouwer/wiki/Styrut-Pickel-(Vande)) (Vande)
 * [Gorthaur](https://github.com/mcculzac/brouwer/wiki/Gorthaur) (Kass)
+* [Savrine Nalbina](https://github.com/mcculzac/brouwer/wiki/Savrine-Nalbina) (Laura)
