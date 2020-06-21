@@ -20,7 +20,7 @@ Languages: | Celestical, Common, Elven, Infernal
 Gloves: | Yes
 | proficiencies: | <ul><li>Arcana</li><li>Deception</li><li>Intimidation</li><li>Persuasion</li><li>Religion</li> |
 | feats: |
-| spells: Suggestion, Mass Healing Word, Haste, Feather Fall, Mage Armor, Disguise Self, Firebolt, Mending, Message, Minor Illusion Prestiditatoin|
+| spells: | Suggestion, Mass Healing Word, Haste, Feather Fall, Mage Armor, Disguise Self, Firebolt, Mending, Message, Minor Illusion Prestiditatoin
 | Age: | 32 |
 
 ---
