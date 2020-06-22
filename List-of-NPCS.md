@@ -18,6 +18,10 @@
 ### Atholl
 * Lord Atholl
 
+## Clergy
+* Archbishop
+* Bishop Lechan
+
 ## Guild Members
 
 ### Merchant's Guild
