@@ -32,5 +32,5 @@ On a river that flows towards Karnaugh and empties out into the ocean next to it
 * Standard layout, has space for two medium size boats, water entrance has a large sliding door that can be opened and closed inside. Can be swum underneath to sneak in. Has a small side hallway+room for storage and relaxing. 
 ### Market
 * Can buy almost everything, no magic items. 
-### Silverfall Mine
+### [Silverfall Mine](https://github.com/mcculzac/brouwer/wiki/Silverfall-Mine)
 * Northwest of town. Has had recent troubles with dangerous parts of the mine being shut down. One section infested by kobolds, rich in silver. One area has lowlying poison gas. Dangerous areas marked but not necessarily blocked off. There's a wide widing path large enough for two wagons that can take material to and from mine.
