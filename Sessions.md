@@ -2,3 +2,5 @@
 * [Session 2](https://github.com/mcculzac/brouwer/wiki/Session-2) 06/09
 * [Session 3](https://github.com/mcculzac/brouwer/wiki/Session-3) 06/16
 * [Session 4](https://github.com/mcculzac/brouwer/wiki/Session-4) 06/23
+* [Session 5](https://github.com/mcculzac/brouwer/wiki/Session-5) 06/30
+* [Session 6](https://github.com/mcculzac/brouwer/wiki/Session-6) 07/07
