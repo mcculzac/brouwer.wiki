@@ -11,4 +11,24 @@ Mayor comes into bar needing a drink, have bartender ask some questions. Have th
 
 ## Session Notes
 
+kass: jewlrey, 2
+ryan: ledger, 20
+brendan: trap doors, 15
+jacob: magic items+detect, 17
+laura: ritual items, 18
+
+leader of company Gibrar Kenker, he personally signs off works with king for silver payments
+
+wooden building near the mine
+
+stealth checks: 21, 14, 9, 7, 14, avg: 13
+
+Can’t See: Ryan, Laura
+
+Break lock to equipment room. Vande let out a canary.
+
+
+Met cassandra, heard about the mayor and how there will be aide coming hopefully in 10 hours at that time. A messenger was sent late, had to wait for the fires to down road. Saw the market square destruction, you guys broke into the building next to the mine. Found out there are weird payment, the workers are paid a lot. You went into the mine, explored some stuff, left hand rule, realized that the mine is attached to an expansive cave system, ran into kobold territory. Nearly died, underground lake draining.
+
+
 ## Summary
