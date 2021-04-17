@@ -7,7 +7,7 @@
 ## Plans
 "And we're starting the session, now... Everyone? Please roll Initiative."
 Attacked by two zombies.
-Crypt: https://github.com/mcculzac/brouwer/wiki/Locations/
+Location: [Crypt](https://github.com/mcculzac/brouwer/wiki/Locations/)
 
 Random notes:
 
