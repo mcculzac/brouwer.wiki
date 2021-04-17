@@ -1,3 +1,10 @@
+# Brouwer 2.0
+* [???]()(Ryan)
+* [???]()(Laura)
+* [???]()(Kass)
+* [???]()(Vande)
+# Brouwer 1.0
+
 * [Evritt Greymane](https://github.com/mcculzac/brouwer/wiki/Evritt-Greymane-(Ryan)) (Ryan)
 * [Bron Steadmor](https://github.com/mcculzac/brouwer/wiki/Bron-Steadmor-(Jackman)) (Jackman)
 * [Lochland Bryne](https://github.com/mcculzac/brouwer/wiki/Lochland-Bryne-(Jacob)) (Jacob)
