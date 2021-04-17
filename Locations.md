@@ -2,8 +2,8 @@
 ## Stevin
 ### Crypt
 Undead and burial place, valuables left buried inside coffins sometimes. Guarded on the outside, but corpses are now walking. Town knows nothing about it, except a crypt worker who is cagey about it (knows but makes his job easier so doesn't care to find out more).
-* A: Two zombies and the 4 coffins that players spawn out of. 
-* B:  Two Zombie Protectors, on passing threshold they use reaction to push character back in. 
+* A: Two very old, dried out zombies and the 4 coffins that players spawn out of. 
+* B:  Two Zombie Protectors, on passing threshold they use reaction to push character back in. They look more recently deceased, little bit taller and more material.
 * C: Pillars provide nice dark shadows. Inside the coffin is 150 GP of jewels and golden necklace. If players take the stuff and villagers find out, they'll be mad. On east wall has writing saying it's Stevin's Crypt. (Stevin was owner of the village but died, and no one really claimed to own it after and it became a mayoral based village).
 * D: A room filled with coffins strewn about. Most are empty, for each one opened, roll 1d6, 6 is 1d6*10 gp, 5 is equipment of some kind, otherwise empty. Takes time to open coffins, if players take too long, [dust devils](https://docs.google.com/spreadsheets/d/1i-PMkOdrR5nqEEh0DZAzypzSYonTBX_-O2TgNP3Juhg/edit#gid=347222282&range=A1) attack.
 * E: A room with little inlets that contain shelves of urns, dimly lit. There is a single Zombie Protector patrolling, can be stealthed around. With DC10 Perception (disadv dim light), can see has some kind of wooden charm on it. Charm is [Stevin's](https://github.com/mcculzac/brouwer/wiki/List-of-NPCS#stevin) good luck charm he firmly believed in. 
