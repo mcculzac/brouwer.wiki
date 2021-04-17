@@ -1,10 +1,11 @@
 # Karnaugh
+## Stevin
+### Crypt
+Undead and burial place, valuables left buried inside coffins sometimes. Guarded on the outside, but corpses are now walking. Town knows nothing about it, except a crypt worker who is cagey about it (knows but makes his job easier so doesn't care to find out more). 
 ## Brouwer
 ### Prancing Horsey
 ### Trotting Unicorn
 * Shopkeep: Derek
-* Party stays here
-* 
 ### Magical Oddities
 * Abandoned, no on in there. Boarded up shop, torches are put out
 * Inside is very dark and a CR 6 monster ([(invisible stalker?)](https://5thsrd.org/gamemaster_rules/monsters/invisible_stalker/))
@@ -21,7 +22,7 @@
 ## Norwich
 On a river that flows towards Karnaugh and empties out into the ocean next to it. River flows from north to southeast.
 * River is corrupted by lyrium dust excess, caused by the manufacturing processes there that the King is having there. Crafting something? underground around there underneath causing excess lyrium to leak into the water supply and enrage creatures nearby. Explicitly, causes those attuned to nature and the forest to attack the supply runs. Prices are high due to the wealth of miners from mining silver.
-### Hurring Colt
+### Hurrying Colt
 * Dark Ale for 10gp, fish special for 15 gp (fish, potatoes, seasoned and cooked in cast iron pan)
 * Frequented by miners, only main tavern in town
 ### Horse Barn
@@ -33,4 +34,4 @@ On a river that flows towards Karnaugh and empties out into the ocean next to it
 ### Market
 * Can buy almost everything, no magic items. 
 ### [Silverfall Mine](https://github.com/mcculzac/brouwer/wiki/Silverfall-Mine)
-* Northwest of town. Has had recent troubles with dangerous parts of the mine being shut down. One section infested by kobolds, rich in silver. One area has lowlying poison gas. Dangerous areas marked but not necessarily blocked off. There's a wide widing path large enough for two wagons that can take material to and from mine.
+* Northwest of town. Has had recent troubles with dangerous parts of the mine being shut down. One section infested by kobolds, rich in silver. One area has lowlying poison gas. Dangerous areas marked but not necessarily blocked off. There's a wide winding path large enough for two wagons that can take material to and from mine.
