@@ -1,4 +1,5 @@
 # Brouwer 2.0
+* [Session 1]https://github.com/mcculzac/brouwer/wiki/Season-2-Session-1) 04/17
 # Brouwer 1.0
 * [Session 1](https://github.com/mcculzac/brouwer/wiki/Session-1) 06/02
 * [Session 2](https://github.com/mcculzac/brouwer/wiki/Session-2) 06/09
