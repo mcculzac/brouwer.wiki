@@ -1,2 +1,1 @@
-ideas:
-i forgot, fuck.
+ryan gets nibbled by zombie and fails con save
