@@ -22,3 +22,4 @@ Random notes:
 
 
 ## Summary
+They kill good. Found the magic charm. Stole from the temple.
