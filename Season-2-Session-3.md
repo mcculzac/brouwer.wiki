@@ -13,7 +13,7 @@ Have them meet Mayor Cauldwell, a jerk, bossy, demeaning. He sees the party comi
 
 If they wait at night, skill checks to see/find undead, multiple, misty, mini boss fight?? Sneaky bodak, opportunistic. With the undead being stirred up it's stirring up older preexisting undead as well. Rare creature not heard of. If they kill it, town in an uproar, crazy scene in the morning. Mayor is less of a dick. The town is an npc, scared, angry, wanting normalcy, confused. Present a +1 shortsword to kill it (actually Weapon of Need).
 
-
+during night fight, they can rescue an npc! will scale to half level in hp and do what they tell him. Carry bags, shop, drive, etc.
 Random notes:
 
 
