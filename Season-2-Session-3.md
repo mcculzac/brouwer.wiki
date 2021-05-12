@@ -32,3 +32,13 @@ SESSION 4:
 Northern lattitude
 warmer
 europe lite
+there is a carpenter in the open market specializing in trikents, body parts, head, figurines. 
+Carpenter: Anen Nhaendrin is a 44 year old female half-elf gladiator.
+She has long, curled, blond hair and blue eyes.
+She has rough green skin.
+She stands 127cm (4'1") tall and has an athletic build.
+She has an oval, very typical face.
+She is missing her right hand. Carves in exaggerated style and abstracty.
+has a hook and tool applicant.
+
+peppers are expensive
