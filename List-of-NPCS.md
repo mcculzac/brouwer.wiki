@@ -1,7 +1,7 @@
 ## Stevin
 * Stevin: Attacks those it think can kill it, tries to avoid killing randomly but loses control. Let it self kind of to be captured, expecting to die, but trying not to be lethal.
 * Mayor Cauldwell: A jerk, bossy, demeaning. Scared of PCs, they're a freak show. Cares about surviving, protecting his position, and feeling superior.
-* Cobb: A middle aged dimwitted man who struggles with the death of his ''girlfriend'' (they weren't that close or dating), and works in the crypt to be close to her and to live. Few ambitions, depressed, getting through day by day.
+* Cobb (Cryptlurker): A middle aged dimwitted man who struggles with the death of his ''girlfriend'' (they weren't that close or dating), and works in the crypt to be close to her and to live. Few ambitions, depressed, getting through day by day.
 
 ## Royalty (The Horners)
 * King Kalagin
