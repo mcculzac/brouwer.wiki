@@ -27,3 +27,8 @@ Random notes:
 
 ## Summary
 They kill good. Found the magic charm. Stole from the temple.
+
+SESSION 4:
+Northern lattitude
+warmer
+europe lite
