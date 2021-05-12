@@ -1,9 +1,20 @@
+## Notes
+
+## Beginning of Session Todo
 
 
+## Plans
+Have them meet Mayor Cauldwell, a jerk, bossy, demeaning. He sees the party coming out of the crypt and they're terrifying, a freak show, Cobb has told him they appeared and killed some undead that were in the crypt. Cauldwell wants to know what they want, and how to get them out of town. If they seem logical and dumb and weird, he'll think to use them to handle the undead in the village people have been seeing. He wants safety, to retain control, and to make those around him feel inferior so he can feel superior.
+
+### Plothooks
+- Cauldwell might ask them to help handle nearby undead. 
+- Kalick, Temple Cleric ask to help undead, can also inspect and identify the charm as somehow containing magic. Looks sylvan.
+- Can randomly hear yelling inside of a house
+- Talking with people on persuasion/intimidation can reveal hearing odd things at night, high rolls reveal someone seeing something move, not the wind, but unnatural.
+- Investigation checks looking for evidence finds a dead spot of grass, brush and trees just outside the village, leading to a hole. Hole leads to bodak abode with things
 
 
-
-
+## Session Notes
 SESSION 4:
 Northern lattitude
 warmer
