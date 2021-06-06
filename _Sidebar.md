@@ -5,3 +5,4 @@
 * [Plots](https://github.com/mcculzac/brouwer/wiki/Plots)
 * [Sessions](https://github.com/mcculzac/brouwer/wiki/Sessions)
 * [Magic Items](https://github.com/mcculzac/brouwer/wiki/Magic-Items)
+* [Resources](https://github.com/mcculzac/brouwer/wiki/Resources)
