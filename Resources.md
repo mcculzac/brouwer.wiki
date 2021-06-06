@@ -1,0 +1,1 @@
+* Wild Magic 1d10,000: https://hideous.github.io/
