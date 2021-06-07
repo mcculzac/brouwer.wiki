@@ -1,1 +1,6 @@
 * Wild Magic 1d10,000: https://hideous.github.io/
+* Useful bits of DMG: https://slyflourish.com/gems_of_the_dmg.html
+* Tools, has CR Calc: https://5e.tools/index.html
+* Tavern Adventure: https://drive.google.com/file/d/1nKujrd8BqBexAKLs0WmhBm_psZYU-iUq/view
+* Another CR Calc: https://iadndmn.neocities.org/CRcalc.html
+* Angry GM: https://theangrygm.com/what-even-is-an-npc/
