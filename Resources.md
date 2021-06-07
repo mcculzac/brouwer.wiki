@@ -5,3 +5,4 @@
 * Another CR Calc: https://iadndmn.neocities.org/CRcalc.html
 * Angry GM: https://theangrygm.com/what-even-is-an-npc/
 * FF DnD: https://www.finalfantasyd20.com/
+* Jekyll: https://forestry.io/blog/how-i-reduced-my-jekyll-build-time-by-61/
