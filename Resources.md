@@ -7,3 +7,4 @@
 * FF DnD: https://www.finalfantasyd20.com/
 * Jekyll: https://forestry.io/blog/how-i-reduced-my-jekyll-build-time-by-61/
 * Magic One-offs Generator: https://slyflourish.com/one_use_5e_magic_items.html
+* Side Kicks: https://media.wizards.com/2018/dnd/downloads/UA_Sidekicks.pdf
