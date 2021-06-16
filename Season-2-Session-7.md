@@ -1,2 +1,4 @@
 Smoke is in the air, it begins to get harder to breathe. The first one was caught pretty quick, but the second one grew pretty large, causing the west edge of town to be devastated. No deaths since people were awake but it burnt mostly south into town. Build a fire destroyed map. Build the underground cave bodak map. Trail of unearthly green residue trailing. Residue (liquid) can be gathered and applied as a +1d4 poison coating that lasts one combat. 
 BOSS FIGHT RYAN >:)
+
+They return, Kass is robbed. Ryan projectile vomits in the tavern. They do big fight, Vande loses an item, in the fight. Ryan is pinned and loses. They win the fight! Level up.
