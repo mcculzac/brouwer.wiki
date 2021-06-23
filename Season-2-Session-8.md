@@ -1,0 +1,1 @@
+Villagers turned into the undead watching and are very happy with the Tree. Ryan's character is going to come to Inn and recruit party to hire them to go after the Bodak, but has worked with local magic shop some free items for them. 
