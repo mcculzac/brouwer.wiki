@@ -1,8 +1,8 @@
 # Brouwer 2.0
 * [???]()(Ryan)
-* [???]()(Laura)
+* [Racc]()(Laura)
 * [???]()(Kass)
-* [???]()(Vande)
+* [Entman (Warwood)]()(Vande)
 # Brouwer 1.0
 
 * [Evritt Greymane](https://github.com/mcculzac/brouwer/wiki/Evritt-Greymane-(Ryan)) (Ryan)
