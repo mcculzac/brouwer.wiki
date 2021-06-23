@@ -1,7 +1,7 @@
 # Brouwer 2.0
 * [???]()(Ryan)
 * [Racc]()(Laura)
-* [???]()(Kass)
+* [Dragana Starag]()(Kass)
 * [Entman (Warwood)]()(Vande)
 # Brouwer 1.0
 
