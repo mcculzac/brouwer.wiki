@@ -8,3 +8,10 @@
 * Jekyll: https://forestry.io/blog/how-i-reduced-my-jekyll-build-time-by-61/
 * Magic One-offs Generator: https://slyflourish.com/one_use_5e_magic_items.html
 * Side Kicks: https://media.wizards.com/2018/dnd/downloads/UA_Sidekicks.pdf
+* Aduio: https://tabletopaudio.com/
+* Monstermaker helper: https://giffyglyph.com/monstermaker/app/
+* DM Quick Ref: https://crobi.github.io/dnd5e-quickref/preview/quickref.html
+* NPC: http://dmheroes.com/
+* Magic Item list: https://www.lordbyng.net/inspiration/
+* How to run Monsters: http://spyandowl.com/the-monsters-know
+* Map Maker: https://dungeondraft.net/
