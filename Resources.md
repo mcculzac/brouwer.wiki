@@ -15,3 +15,4 @@
 * Magic Item list: https://www.lordbyng.net/inspiration/
 * How to run Monsters: http://spyandowl.com/the-monsters-know
 * Map Maker: https://dungeondraft.net/
+* (N)PC Generator: https://whothefuckismydndcharacter.com/
