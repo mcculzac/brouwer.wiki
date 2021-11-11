@@ -1,5 +1,6 @@
 # Fey Witchlight
 * [Session 1](https://github.com/mcculzac/brouwer/wiki/Fey-Session-1) 11/10
+* [Character Status](https://github.com/mcculzac/brouwer/wiki/Fey-Status) 
 
 # Brouwer 2.0
 * [Session 9](https://github.com/mcculzac/brouwer/wiki/Season-2-Session-9) 06/29
