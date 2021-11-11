@@ -1,3 +1,9 @@
+# Fey
+* [Brogar]() (Brendan)
+* [Dante Faunte aka Goomi]() (Jacob)
+* [Juliana]() (Laura)
+* [Terin Penthe]() (Keana)
+
 # Brouwer 2.0
 * [Altair Tentenbaum?]()(Ryan)
 * [Racc]()(Laura)
