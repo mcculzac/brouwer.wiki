@@ -1,3 +1,6 @@
+# Fey Witchlight
+* [Session 1](https://github.com/mcculzac/brouwer/wiki/Fey-Session-1) 11/10
+
 # Brouwer 2.0
 * [Session 9](https://github.com/mcculzac/brouwer/wiki/Season-2-Session-9) 06/29
 * [Session 8](https://github.com/mcculzac/brouwer/wiki/Season-2-Session-8) 06/22
