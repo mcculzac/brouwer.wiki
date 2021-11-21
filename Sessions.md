@@ -1,4 +1,5 @@
 # Fey Witchlight
+* [Session 2](https://github.com/mcculzac/brouwer/wiki/Fey-Session-2) 11/17
 * [Session 1](https://github.com/mcculzac/brouwer/wiki/Fey-Session-1) 11/10
 * [Character Status](https://github.com/mcculzac/brouwer/wiki/Fey-Status) 
 
