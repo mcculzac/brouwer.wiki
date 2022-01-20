@@ -1,5 +1,5 @@
 # Fey
-* [Brogar]() (Brendan)
+* [Brogar](https://github.com/mcculzac/brouwer/wiki/Brogar-(Brendan)) (Brendan)
 * [Dante Faunte aka Goomi]() (Jacob)
 * [Juliana]() (Laura)
 * [Terin Penthe]() (Keana)
